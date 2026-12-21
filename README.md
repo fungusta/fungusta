@@ -21,5 +21,5 @@ These are my three highest-level cats right now:
 <!-- TOP_PETS_START -->
 - **[cat-type](https://github.com/fungusta/cat-type)** – level 494
 - **[StiksTheGame](https://github.com/fungusta/StiksTheGame)** – level 110
-- **[portfolio-page](https://github.com/fungusta/portfolio-page)** – level 63
+- **[portfolio-page](https://github.com/fungusta/portfolio-page)** – level 85
 <!-- TOP_PETS_END -->
